@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* 平滑滚动效果 */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 全屏背景容器 */
+.fullscreen-bg {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+/* 添加深色叠加层提高文字可读性 */
+/* .fullscreen-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+} */
+
+header {
+    text-align: center;
+    padding: 4rem 0;
+    position: relative;
+    /* height: 10vh; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.animated-text {
+    font-size: 4.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.1s linear;
+    position: fixed;
+    top: 37%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 1;
+    z-index: 10;
+    filter: blur(0px);
+    white-space: nowrap
+}
+
+/* 内容区域 */
+.content {
+    position: absolute;
+    top: 50%;
+    /* z-index: 2; */
+    max-width: 800px;
+}
+
+p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* 链接按钮样式 */
+.custom-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 30px;
+    border: 2px solid #fff;
+    border-radius: 30px;
+    background: transparent;
+    color: #fff;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    transform-origin: center;
+    /* z-index: 2; */
+}
+
+/* 链接悬停效果 */
+.custom-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: scale(1.05);
+}
+
+/* 链接按钮三角形元素 */
+.link-arrow {
+    width: 0;
+    height: 0;
+    border-top: 6px solid transparent;
+    border-bottom: 6px solid transparent;
+    border-left: 10px solid #fff;
+    margin-left: 10px;
+    animation: arrowMoveFade 1s linear infinite;
+    position: relative;
+}
+
+/* 链接按钮三角形动画 */
+@keyframes arrowMoveFade {
+    0% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    90% {
+        transform: translateX(30px);
+        opacity: 0;
+    }
+    91% {
+        transform: translateX(0);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 0;
+    }
+}
+
+/* 页面其他内容样式 */
+.page1 {
+    padding: 80px 20px;  /* 上下左右填充 */
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 100vh;
+}
+
+.page2 {
+    background: #2b5f93;
+    padding: 80px 20px;  /* 上下左右填充 */
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 100vh;
+}
+
+.page3 {
+    background: #9a6b41;
+    padding: 80px 20px;  /* 上下左右填充 */
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 100vh;
+}
+
+.page4 {
+    background: #306850;
+    padding: 80px 20px;  /* 上下左右填充 */
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 100vh;
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    
+    p {
+        font-size: 1.1rem;
+    }
+}

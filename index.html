@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RENDIDI - 首页</title>
+    <link rel="icon" type="image/x-icon" href="20250610181727.jpg">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index_navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="test4.html" class="logo-link">
+            <div class="logo">
+                <img src="headshot1.jpg" alt="网站Logo" class="logo-image">
+                <span>RENDIDI</span>
+            </div>
+        </a>
+
+        <div class="nav-links">
+            <a href="#">首 页</a>
+            <a href="#next1">赛博炼丹</a>
+            <a href="#next2">前端筑术</a>
+            <a href="#next3">资源库</a>
+            <a href="#next4">我与山海</a>
+            
+            <!-- 设置按钮和下拉菜单容器 -->
+            <div class="settings-container" id="settingsContainer">
+                <button class="settings-btn" id="settingsBtn">
+                    <span class="hamburger"></span>
+                </button>
+                <!-- 连接区域 - 解决按钮和窗口之间的间隙问题 -->
+                <div class="settings-connector" id="settingsConnector"></div>
+                <div class="settings-dropdown" id="settingsDropdown">
+                    <h3>设置</h3>
+                    <ul>
+                        <li>
+                            <button id="themeToggleBtn">
+                                <i class="fas fa-moon" id="themeIcon"></i>
+                                <span>夜间模式</span>
+                                <span class="theme-toggle"></span>
+                            </button>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-user"></i>
+                                <span>账户管理</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-bell"></i>
+                                <span>通知设置</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-question-circle"></i>
+                                <span>帮助中心</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-sign-out-alt"></i>
+                                <span>退出登录</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 全屏背景部分 -->
+    <div class="fullscreen-bg">
+        <header>
+            <h1 class="animated-text">世事如苍狗，生命终凋零</h1>
+        </header>
+
+        <div class="content">
+            <p>欢迎来到rendidi个人空间<br>I've been waiting for you for a long time.</p>
+            <a class="custom-link" href="#next1">
+                开始探索
+                <span class="link-arrow"></span>
+            </a>
+        </div>
+
+    </div>
+    
+    <!-- 页面其他内容 -->
+    <div class="page1" id="next1">
+        
+    </div>
+
+    <div class="page2" id="next2">
+        
+    </div>
+
+    <div class="page3" id="next3">
+        
+    </div>
+
+    <div class="page4" id="next4">
+        
+    </div>
+    
+    <footer>
+        <p>© 2023 全屏背景示例 | 使用CSS背景图片实现</p>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="index_navbar.js"></script>
+</body>
+</html>
